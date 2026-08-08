@@ -1,6 +1,6 @@
-# Work Update
+# README
 
-New Apps Script (v2) is ready and tested by me end to end — it is working absolutely fine. Here is the follow-up guide:
+New Apps Script (v2) is ready and tested end to end — Here is the follow-up guide:
 
 ---
 
